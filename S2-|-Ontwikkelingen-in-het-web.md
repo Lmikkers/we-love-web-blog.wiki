@@ -10,7 +10,6 @@ Ik ben ook al een tijde aangemeld op Free Code Camp van Quincy Larson, dit is ge
 <img width="440" alt="image" src="https://github.com/Lmikkers/we-love-web-blog/assets/94455811/1e4dcf15-0717-4749-8e28-e2cf66cabcbe">
 <img width="440" alt="image" src="https://github.com/Lmikkers/we-love-web-blog/assets/94455811/5258b84d-cf27-4115-b0e5-df80a9e2095a">
 
-
 ## Artikelen lezen
 ### 1. Scroll driven Animations
 <img width="614" alt="image" src="https://github.com/Lmikkers/we-love-web-blog/assets/94455811/f32354c6-3c95-4aba-8903-fdccad500993">
@@ -24,4 +23,6 @@ Als ik dit wil gebruiken is dit handig voor PE:
 ## Cursussen volgen
 Ik heb cursussen gevolgd van `Programming course` en `Javascript course`. 
 
-Verder kwam ik er dit project niet helemaal uit met chart.js, dus heb hiervoor onderzoek gedaan en een video bekeken hoe ik een grafiek aan kan maken.
+Verder kwam ik er dit project niet helemaal uit met chart.js, dus heb hiervoor onderzoek gedaan en heb ik een turtorial gevolgd hoe ik een grafiek aan kan maken.
+
+> Bron: https://www.chartjs.org/docs/latest/getting-started/
