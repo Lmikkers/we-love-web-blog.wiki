@@ -9,6 +9,8 @@ Ik heb me ingeschreven op CSS-Weekly, hierdoor krijg ik elke week artikels, tuto
 ### Scroll driven Animations
 <img width="614" alt="image" src="https://github.com/Lmikkers/we-love-web-blog/assets/94455811/f32354c6-3c95-4aba-8903-fdccad500993">
 
-In de CSS weekly kreeg ik een mail over scroll driven animations, ik wilde hier meer over weten dus ben de video hiervan gaan kijken.
+In de CSS weekly kreeg ik een mail over scroll driven animations, ik wilde hier meer over weten dus ben de video hiervan gaan kijken. Bramus van Damme en is een developer en engineer bij Google hij vertelt in deze video dat je geen libary's meer nodig hebt en dat de scroll-driven animation nu onderdeel is van het platform.
+
+Wat vond ik ervan?
 
 ## Cursussen volgen
