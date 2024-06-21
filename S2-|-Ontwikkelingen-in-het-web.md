@@ -5,6 +5,8 @@ Om goed op de hoogte te zijn van de nieuwste ontwikkelingen in het web/ frontend
 
 Ik heb me ingeschreven op CSS-Weekly, hierdoor krijg ik elke week artikels, tutorials, experiments, and tools. Ik hoop dat dit gaat helpen met het op de hoogte te houden van css. Ik kijk ook af en toe op CSS-tricks. Ik gebruik namelijk veel `CSS` met mij projecten.
 
+Ik ben ook al een tijde aangemeld op Free Code Camp van Quincy Larson, dit is geloof ik nog van mijn vorige studie. Hij stuurt elke week `five freeCodeCamp resources`. Heel af en toe kijk ik hier op, maar kan hier wel vaker naar kijken,
+
 ## Artikelen lezen
 ### 1. Scroll driven Animations
 <img width="614" alt="image" src="https://github.com/Lmikkers/we-love-web-blog/assets/94455811/f32354c6-3c95-4aba-8903-fdccad500993">
