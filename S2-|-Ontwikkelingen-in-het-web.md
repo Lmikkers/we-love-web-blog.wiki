@@ -7,7 +7,8 @@ Ik heb me ingeschreven op CSS-Weekly, hierdoor krijg ik elke week artikels, tuto
 
 Ik ben ook al een tijde aangemeld op Free Code Camp van Quincy Larson, dit is geloof ik nog van mijn vorige studie. Hij stuurt elke week `five freeCodeCamp resources`. Heel af en toe kijk ik hier op, maar kan hier wel vaker naar kijken.
 
-<img width="650" alt="image" src="https://github.com/Lmikkers/we-love-web-blog/assets/94455811/1e4dcf15-0717-4749-8e28-e2cf66cabcbe">
+<img width="330" alt="image" src="https://github.com/Lmikkers/we-love-web-blog/assets/94455811/1e4dcf15-0717-4749-8e28-e2cf66cabcbe">
+<img width="330" alt="image" src="https://github.com/Lmikkers/we-love-web-blog/assets/94455811/5258b84d-cf27-4115-b0e5-df80a9e2095a">
 
 
 ## Artikelen lezen
