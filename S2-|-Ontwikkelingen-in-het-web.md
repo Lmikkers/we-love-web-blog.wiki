@@ -22,3 +22,6 @@ Als ik dit wil gebruiken is dit handig voor PE:
 
 
 ## Cursussen volgen
+Ik heb cursussen gevolgd van `Programming course` en `Javascript course`. 
+
+Verder kwam ik er dit project niet helemaal uit met chart.js, dus heb hiervoor onderzoek gedaan en een video bekeken hoe ik een grafiek aan kan maken.
